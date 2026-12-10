@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Source / reference videos not used by the page (kept locally only)
+/Changan-page.mp4
+/book-a-ride.mp4
+assets/videos/inspiration.mp4
+assets/videos/hero.mp4
+assets/videos/spotlight-book-a-ride.mp4
+assets/videos/mikano-changan-cs95-showroom-720p-web.mp4
+
+# Vercel
+.vercel
