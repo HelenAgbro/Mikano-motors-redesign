@@ -42,7 +42,13 @@
       //   data-slow-until="4.3"  play the opening up to this time slowed down...
       //   data-slow-rate="0.5"   ...at this speed, then carry on at normal speed
       var holdMs = parseInt(video.getAttribute("data-hold") || "0", 10);
+      //   data-poster-portrait / data-start-portrait   used when a phone held upright gets
+      //   the portrait file (picked by the <source media> query)
+      var portrait = window.matchMedia("(max-width: 720px) and (orientation: portrait)").matches;
+      var portraitPoster = video.getAttribute("data-poster-portrait");
+      if (portrait && portraitPoster) video.poster = portraitPoster;
       var startAt = parseFloat(video.getAttribute("data-start") || "0");
+      if (portrait && video.hasAttribute("data-start-portrait")) startAt = parseFloat(video.getAttribute("data-start-portrait")) || 0;
       var slowUntil = parseFloat(video.getAttribute("data-slow-until") || "0");
       var slowRate = parseFloat(video.getAttribute("data-slow-rate") || "1");
       //   data-rate="0.7"        overall playback speed (1 = normal)
@@ -419,16 +425,20 @@
   }
 
   /* Vehicle page: every Changan model, with exterior colours, interior and engine photos. */
-  function initRange() {
-    var root = document.getElementById("range");
-    var dataEl = root && root.querySelector("[data-range-data]");
+  function initRanges() {
+    var openLightbox = makeLightbox();
+    document.querySelectorAll("[data-range]").forEach(function (root) { initRange(root, openLightbox); });
+  }
+
+  function initRange(root, openLightbox) {
+    var dataEl = root.querySelector("[data-range-data]");
     if (!dataEl) return;
     var models = JSON.parse(dataEl.textContent);
     var byKey = {};
     models.forEach(function (m) { byKey[m.key] = m; });
 
     var rail = root.querySelector("[data-range-rail]");
-    var cards = Array.prototype.slice.call(rail.querySelectorAll("[data-model]"));
+    var cards = rail ? Array.prototype.slice.call(rail.querySelectorAll("[data-model]")) : [];
     var filters = Array.prototype.slice.call(root.querySelectorAll("[data-filter]"));
     var progress = root.querySelector("[data-range-progress]");
     var prevRail = root.querySelector("[data-range-prev]");
@@ -441,7 +451,6 @@
     var options = root.querySelector("[data-viewer-options]");
     var cta = root.querySelector("[data-viewer-cta]");
     var status = root.querySelector("[data-viewer-status]");
-    var openLightbox = makeLightbox();
     var viewer = root.querySelector(".viewer");
     var LABELS = { exterior: "Exterior", interior: "Interior", wheels: "Wheels", engine: "Engine" };
 
@@ -631,9 +640,9 @@
     }
 
     function renderCta() {
+      if (!cta) return;
       var m = state.model;
-      cta.href = m.href;
-      cta.querySelector("span").textContent = "View the " + m.name;
+      cta.querySelector("span").textContent = "Test drive the " + m.name;
     }
 
     function renderAll(animate) {
@@ -703,6 +712,8 @@
         updateRail();
       });
     });
+
+    if (!rail) { selectModel(models[0].key, false); return; }
 
     /* Rail progress bar and arrows */
     function updateRail() {
@@ -774,7 +785,7 @@
     initAwards();
     initNewsletter();
     initTabs();
-    initRange();
+    initRanges();
     initVbar();
     runIntro(revealHero);
   });

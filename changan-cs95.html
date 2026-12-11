@@ -13,7 +13,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap" rel="stylesheet">
 
-  <link rel="preload" as="image" href="assets/images/cs95/cs95-hero-poster.jpg">
+  <link rel="preload" as="image" href="assets/images/cs95/cs95-hero-poster.jpg" media="not all and (max-width: 720px) and (orientation: portrait)">
+  <link rel="preload" as="image" href="assets/images/cs95/cs95-hero-poster-portrait.jpg" media="(max-width: 720px) and (orientation: portrait)">
   <link rel="stylesheet" href="css/styles.css">
   <script>document.documentElement.classList.add("js");</script>
   <script src="js/main.js" defer></script>
@@ -35,10 +36,10 @@
 
       <nav class="header-actions" aria-label="Quick links">
         <a class="header-link header-link--text" href="https://wa.me/2349045163359" target="_blank" rel="noopener">WhatsApp<span class="visually-hidden"> (opens in a new tab)</span></a>
-        <a class="header-link header-link--icon" href="https://mikanomotors.com/vehicles" aria-label="Search vehicles">
+        <a class="header-link header-link--icon" href="index.html#brands" aria-label="Browse our brands">
           <img src="assets/icons/search.svg" width="22" height="22" alt="">
         </a>
-        <a class="header-link header-link--icon" href="https://mikanomotors.com/page/dealer-network" aria-label="Find a showroom">
+        <a class="header-link header-link--icon" href="index.html#contact" aria-label="Find our showroom">
           <img src="assets/icons/location.svg" width="22" height="22" alt="">
         </a>
       </nav>
@@ -49,10 +50,10 @@
       <nav class="menu__panel" aria-label="Main">
         <ul class="menu__list">
           <li><a href="index.html#brands">Brands</a></li>
-          <li><a href="https://mikanomotors.com/vehicles">All vehicles</a></li>
+          <li><a href="changan-cs95.html">Changan CS95</a></li>
           <li><a href="index.html#promise">The Mikano promise</a></li>
           <li><a href="index.html#news">News &amp; events</a></li>
-          <li><a href="https://mikanomotors.com/page/book-service">Book a service</a></li>
+          <li><a href="https://wa.me/2349045163359" target="_blank" rel="noopener">Book a service</a></li>
           <li><a href="https://mikanomotors.com/page/book-test-drive">Book a test drive</a></li>
         </ul>
       </nav>
@@ -64,7 +65,8 @@
     <section class="vhero" aria-labelledby="vhero-title">
       <div class="vhero__media">
         <video class="vhero__video" muted loop playsinline preload="auto" data-hold="1000"
-               poster="assets/images/cs95/cs95-hero-poster.jpg" aria-hidden="true" data-bg-video>
+               poster="assets/images/cs95/cs95-hero-poster.jpg" data-poster-portrait="assets/images/cs95/cs95-hero-poster-portrait.jpg" aria-hidden="true" data-bg-video>
+          <source src="assets/videos/changan-cs95-portrait.mp4" type="video/mp4" media="(max-width: 720px) and (orientation: portrait)">
           <source src="assets/videos/changan-cs95.mp4" type="video/mp4">
         </video>
       </div>
@@ -75,7 +77,7 @@
           <nav class="crumbs" aria-label="Breadcrumb">
             <ol>
               <li><a href="/">Home</a></li>
-              <li><a href="https://mikanomotors.com/brands/changan-cars-nigeria">Changan</a></li>
+              <li><a href="index.html#brands">Changan</a></li>
               <li><span aria-current="page">CS95</span></li>
             </ol>
           </nav>
@@ -116,10 +118,11 @@
           <span>Full-size SUV</span>
         </div>
         <nav class="vbar__tabs" aria-label="On this page">
-          <a href="#range" data-vbar-link>Models</a>
+          <a href="#gallery" data-vbar-link>Gallery</a>
           <a href="#highlights" data-vbar-link>Highlights</a>
           <a href="#specs" data-vbar-link>Specifications</a>
           <a href="#ownership" data-vbar-link>Ownership</a>
+          <a href="#models" data-vbar-link>Other models</a>
         </nav>
         <div class="vbar__actions">
           <a class="btn vbar__btn--whatsapp" href="https://wa.me/2349045163359" target="_blank" rel="noopener">
@@ -130,19 +133,248 @@
       </div>
     </div>
 
-    <!-- ============ The Changan range (model viewer) ============ -->
-    <section class="section range" id="range" aria-labelledby="range-title">
+    <!-- ============ CS95 gallery ============ -->
+    <section class="section range range--gallery" id="gallery" aria-labelledby="gallery-title" data-range>
       <div class="container">
         <div class="range__head" data-reveal>
-          <p class="eyebrow eyebrow--red">The Changan range</p>
-          <h2 class="section-title" id="range-title">Explore every Changan.</h2>
-          <p class="range__intro">Choose a model, then explore it inside and out. Pick a colour and every view changes with it.</p>
+          <p class="eyebrow">Gallery</p>
+          <h2 class="section-title" id="gallery-title">The CS95, inside and out.</h2>
+          <p class="range__intro">Choose a colour and every exterior view changes with it. Then look inside, at the wheels and under the bonnet.</p>
+        </div>
+
+        <div class="viewer" data-viewer data-reveal>
+          <p class="visually-hidden" aria-live="polite" data-viewer-status></p>
+          <div class="viewer__stage">
+            <button class="viewer__main" type="button" aria-label="Open photo full screen" data-viewer-open>
+              <img data-viewer-img src="assets/images/changan/cs95/video-0-2.jpg" width="1800" height="1200" alt="Grey Changan CS95">
+              <span class="viewer__expand" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+            </button>
+            <div class="viewer__pager">
+              <button type="button" aria-label="Previous photo" data-viewer-prev><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <span data-viewer-count>1 / 1</span>
+              <button type="button" aria-label="Next photo" data-viewer-next><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            </div>
+          </div>
+          <div class="viewer__side" data-viewer-side></div>
+
+          <div class="viewer__bar">
+            <div class="viewer__tabs" role="tablist" aria-label="Photo type" data-viewer-tabs>
+              <button type="button" role="tab" data-view="exterior">Exterior</button>
+              <button type="button" role="tab" data-view="interior">Interior</button>
+              <button type="button" role="tab" data-view="wheels">Wheels</button>
+              <button type="button" role="tab" data-view="engine">Engine</button>
+            </div>
+          </div>
+          <div class="viewer__foot">
+            <div class="viewer__options" data-viewer-options></div>
+          </div>
+        </div>
+      </div>
+
+      <dialog class="lightbox" aria-label="Changan photos" data-lightbox>
+        <div class="lightbox__frame">
+          <img class="lightbox__img" src="" alt="" data-lightbox-img>
+          <p class="lightbox__count" aria-live="polite" data-lightbox-count></p>
+        </div>
+        <button class="lightbox__btn lightbox__close" type="button" aria-label="Close photos" data-lightbox-close>
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <button class="lightbox__btn lightbox__prev" type="button" aria-label="Previous photo" data-lightbox-prev>
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="lightbox__btn lightbox__next" type="button" aria-label="Next photo" data-lightbox-next>
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </dialog>
+
+      <script type="application/json" data-range-data>[{"key":"cs95","name":"CS95","full":"Changan CS95","type":"SUV","tagline":"Full-size, seven-seat SUV","card":{"src":"assets/images/changan/cs95/01-card.png","w":806,"h":552},"colours":[{"name":"Grey","hex":"#6f7377","images":[{"src":"assets/images/changan/cs95/video-0-2.jpg","w":1280,"h":720,"alt":"Grey Changan CS95"},{"src":"assets/images/changan/cs95/video-2-6.jpg","w":1280,"h":720,"alt":"Grey Changan CS95"},{"src":"assets/images/changan/cs95/video-1-6.jpg","w":1280,"h":720,"alt":"Grey Changan CS95"}]},{"name":"Black","hex":"#1d1e20","images":[{"src":"assets/images/changan/cs95/video-8-3.jpg","w":1280,"h":720,"alt":"Black Changan CS95"},{"src":"assets/images/changan/cs95/video-5-3.jpg","w":1280,"h":720,"alt":"Black Changan CS95"},{"src":"assets/images/changan/cs95/video-15-6.jpg","w":1280,"h":720,"alt":"Black Changan CS95"},{"src":"assets/images/changan/cs95/video-18-6.jpg","w":1280,"h":720,"alt":"Black Changan CS95"},{"src":"assets/images/changan/cs95/01.png","w":806,"h":552,"alt":"Black Changan CS95"}]},{"name":"White","hex":"#f2f2ef","images":[{"src":"assets/images/changan/cs95/03.jpg","w":1600,"h":938,"alt":"White Changan CS95"},{"src":"assets/images/changan/cs95/06.jpg","w":1600,"h":1010,"alt":"White Changan CS95"},{"src":"assets/images/changan/cs95/09.jpg","w":1600,"h":1067,"alt":"White Changan CS95"}]}],"interior":[{"src":"assets/images/changan/cs95/video-10-6.jpg","w":1280,"h":720,"alt":"Changan CS95 interior"},{"src":"assets/images/changan/cs95/video-14-4.jpg","w":1280,"h":720,"alt":"Changan CS95 interior"},{"src":"assets/images/changan/cs95/video-12-6.jpg","w":1280,"h":720,"alt":"Changan CS95 interior"},{"src":"assets/images/changan/cs95/02.jpg","w":1600,"h":751,"alt":"Changan CS95 interior"},{"src":"assets/images/changan/cs95/05.jpg","w":1600,"h":965,"alt":"Changan CS95 interior"},{"src":"assets/images/changan/cs95/07.jpg","w":1600,"h":963,"alt":"Changan CS95 interior"},{"src":"assets/images/changan/cs95/10.jpg","w":1600,"h":988,"alt":"Changan CS95 interior"},{"src":"assets/images/changan/cs95/08.jpg","w":1225,"h":538,"alt":"Changan CS95 interior"}],"wheels":[{"src":"assets/images/changan/cs95/video-20-0.jpg","w":1280,"h":720,"alt":"Changan CS95 wheel"}],"engine":[{"src":"assets/images/changan/cs95/04.jpg","w":652,"h":474,"alt":"Changan CS95 engine"}]}]</script>
+    </section>
+
+    <!-- ============ Highlights ============ -->
+    <section class="section highlights" id="highlights" aria-labelledby="highlights-title">
+      <div class="container">
+        <div data-reveal>
+          <p class="eyebrow eyebrow--red">Highlights</p>
+          <h2 class="section-title" id="highlights-title">Built for how Nigeria drives.</h2>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Highlights" data-tabs data-reveal>
+          <button class="tab" type="button" role="tab" id="tab-performance" aria-controls="panel-performance" aria-selected="true">Performance</button>
+          <button class="tab" type="button" role="tab" id="tab-safety" aria-controls="panel-safety" aria-selected="false" tabindex="-1">Safety</button>
+          <button class="tab" type="button" role="tab" id="tab-technology" aria-controls="panel-technology" aria-selected="false" tabindex="-1">Technology</button>
+          <button class="tab" type="button" role="tab" id="tab-design" aria-controls="panel-design" aria-selected="false" tabindex="-1">Design</button>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-performance" aria-labelledby="tab-performance" tabindex="0">
+          <ul class="features" role="list">
+            <li class="feature">
+              <img class="feature__img feature__img--contain" src="assets/images/cs95/cs95-engine.jpg" width="652" height="474" loading="lazy" alt="">
+              <div class="feature__body"><h3>BlueWhale 2.0 litre turbo</h3><p>Direct injection and efficient combustion give 233 horsepower and 360 Nm of torque, with sensible fuel use.</p></div>
+            </li>
+            <li class="feature">
+              <img class="feature__img" src="assets/images/changan/cs95/video-10-6.jpg" width="1280" height="720" loading="lazy" alt="">
+              <div class="feature__body"><h3>Aisin six-speed automatic</h3><p>Smooth, consistent shifts, with four drive modes: Normal, Eco, Snow and Sport.</p></div>
+            </li>
+            <li class="feature">
+              <img class="feature__img" src="assets/images/changan/cs95/video-2-6.jpg" width="1280" height="720" loading="lazy" alt="">
+              <div class="feature__body"><h3>BorgWarner intelligent 4WD</h3><p>Shifts grip to where it is needed on mixed roads, with hill descent control for steep, loose ground.</p></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-safety" aria-labelledby="tab-safety" tabindex="0" hidden>
+          <ul class="features" role="list">
+            <li class="feature">
+              <img class="feature__img" src="assets/images/cs95/cs95-airbags.jpg" width="1225" height="538" loading="lazy" alt="">
+              <div class="feature__body"><h3>Airbags all round</h3><p>Driver, passenger and front side airbags, plus one-piece curtain airbags for the front and rear rows.</p></div>
+            </li>
+            <li class="feature">
+              <img class="feature__img" src="assets/images/changan/cs95/video-1-6.jpg" width="1280" height="720" loading="lazy" alt="">
+              <div class="feature__body"><h3>Lane departure and emergency braking</h3><p>Warnings when you drift, and automatic braking that helps when traffic stops suddenly.</p></div>
+            </li>
+            <li class="feature">
+              <img class="feature__img" src="assets/images/cs95/cs95-cluster.jpg" width="2000" height="1205" loading="lazy" alt="">
+              <div class="feature__body"><h3>Parking help, front and rear</h3><p>Sensors at both ends and the LCDA reversing assist make tight Lagos parking easier.</p></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-technology" aria-labelledby="tab-technology" tabindex="0" hidden>
+          <ul class="features" role="list">
+            <li class="feature">
+              <img class="feature__img" src="assets/images/cs95/cs95-cluster.jpg" width="2000" height="1205" loading="lazy" alt="">
+              <div class="feature__body"><h3>12.3 inch HD screens</h3><p>High-definition touch screens across the range keep the driver and the car connected.</p></div>
+            </li>
+            <li class="feature">
+              <img class="feature__img" src="assets/images/cs95/cs95-storage.jpg" width="2000" height="1235" loading="lazy" alt="">
+              <div class="feature__body"><h3>Adaptive cruise control</h3><p>Keeps a set gap to the car ahead, so long highway runs need less effort.</p></div>
+            </li>
+            <li class="feature">
+              <img class="feature__img" src="assets/images/cs95/cs95-cabin.jpg" width="2000" height="939" loading="lazy" alt="">
+              <div class="feature__body"><h3>In-Call connected car</h3><p>Changan's In-Call system links your phone and the car for calls, music and navigation.</p></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-design" aria-labelledby="tab-design" tabindex="0" hidden>
+          <ul class="features" role="list">
+            <li class="feature">
+              <img class="feature__img" src="assets/images/changan/cs95/video-0-2.jpg" width="1280" height="720" loading="lazy" alt="">
+              <div class="feature__body"><h3>Butterfly-wing face</h3><p>A wide grille and sharp LED lights give the CS95 a clean, confident front.</p></div>
+            </li>
+            <li class="feature">
+              <img class="feature__img" src="assets/images/cs95/cs95-cabin.jpg" width="2000" height="939" loading="lazy" alt="">
+              <div class="feature__body"><h3>Panoramic skylight</h3><p>A large glass roof brings light into all three rows.</p></div>
+            </li>
+            <li class="feature">
+              <img class="feature__img" src="assets/images/cs95/cs95-storage.jpg" width="2000" height="1235" loading="lazy" alt="">
+              <div class="feature__body"><h3>Forest Air and Pioneer sound</h3><p>Air purification keeps the cabin fresh, and 10 Pioneer Hi-Fi speakers fill it with sound.</p></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Specifications ============ -->
+    <section class="section specs" id="specs" aria-labelledby="specs-title">
+      <div class="container">
+        <div class="specs__head" data-reveal>
+          <div>
+            <p class="eyebrow eyebrow--red">Specifications</p>
+            <h2 class="section-title" id="specs-title">The key numbers.</h2>
+          </div>
+          <a class="btn" href="https://mikanomotors.com/page/get-quote">
+            <span>Request the brochure</span>
+            <svg class="btn__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+
+        <div class="spec-groups">
+          <div class="spec-group" data-reveal>
+            <h3>Engine and drive</h3>
+            <dl>
+              <div><dt>Engine</dt><dd>BlueWhale 2.0 litre turbo petrol</dd></div>
+              <div><dt>Fuel delivery</dt><dd>Direct injection</dd></div>
+              <div><dt>Power</dt><dd>233 hp</dd></div>
+              <div><dt>Torque</dt><dd>360 Nm</dd></div>
+              <div><dt>Gearbox</dt><dd>Aisin 6-speed automatic</dd></div>
+              <div><dt>Drive</dt><dd>BorgWarner intelligent 4WD</dd></div>
+              <div><dt>Drive modes</dt><dd>Normal, Eco, Snow, Sport</dd></div>
+            </dl>
+          </div>
+          <div class="spec-group" data-reveal style="--reveal-delay: 80ms">
+            <h3>Safety and assistance</h3>
+            <dl>
+              <div><dt>ABS and brake force distribution</dt><dd>Yes</dd></div>
+              <div><dt>Hill hold and hill descent</dt><dd>Yes</dd></div>
+              <div><dt>Auto Hold</dt><dd>Yes</dd></div>
+              <div><dt>Lane departure warning</dt><dd>Yes</dd></div>
+              <div><dt>Emergency braking</dt><dd>Yes</dd></div>
+              <div><dt>Parking sensors</dt><dd>Front and rear</dd></div>
+              <div><dt>Airbags</dt><dd>Front, side and curtain</dd></div>
+            </dl>
+          </div>
+          <div class="spec-group" data-reveal style="--reveal-delay: 160ms">
+            <h3>Size and comfort</h3>
+            <dl>
+              <div><dt>Body</dt><dd>Full-size SUV</dd></div>
+              <div><dt>Seats</dt><dd>7</dd></div>
+              <div><dt>Screens</dt><dd>12.3 inch HD</dd></div>
+              <div><dt>Audio</dt><dd>10 Pioneer Hi-Fi speakers</dd></div>
+              <div><dt>Roof</dt><dd>Panoramic skylight</dd></div>
+              <div><dt>Air quality</dt><dd>Forest Air purification</dd></div>
+            </dl>
+          </div>
+        </div>
+        <p class="specs__note">Specifications and features as listed for the CS95 on Mikano Motors' website. Ask the team for full dimensions.</p>
+      </div>
+    </section>
+
+    <!-- ============ Included with every CS95 ============ -->
+    <section class="section included" id="ownership" aria-labelledby="included-title" data-theme="dark">
+      <div class="container">
+        <div data-reveal>
+          <p class="eyebrow eyebrow--red">Included with every CS95</p>
+          <h2 class="section-title" id="included-title">Bought from Mikano. Backed by Mikano.</h2>
+        </div>
+        <ul class="benefits benefits--four" role="list">
+          <li class="benefit" data-reveal>
+            <span class="benefit__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <h3 class="benefit__title">6 years or 200,000 km</h3>
+            <p class="benefit__text">Warranty cover on every Changan Mikano sells.</p>
+          </li>
+          <li class="benefit" data-reveal style="--reveal-delay: 80ms">
+            <span class="benefit__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg></span>
+            <h3 class="benefit__title">24/7 roadside help</h3>
+            <p class="benefit__text">One call for a flat tyre, a dead battery or worse.</p>
+          </li>
+          <li class="benefit" data-reveal style="--reveal-delay: 160ms">
+            <span class="benefit__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0 5 5L22 14l-8 8-2.3-2.3a4 4 0 0 0-5-5L4 12l8-8 2.7 2.3Z"/></svg></span>
+            <h3 class="benefit__title">Genuine parts and service</h3>
+            <p class="benefit__text">Trained technicians, and parts kept in stock.</p>
+          </li>
+          <li class="benefit" data-reveal style="--reveal-delay: 240ms">
+            <span class="benefit__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M2 10h20M16 15h2M6 6V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></span>
+            <h3 class="benefit__title">From 10% down</h3>
+            <p class="benefit__text">Payment plans through Mikano's finance partners.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Other Changan models (model viewer) ============ -->
+    <section class="section range range--others" id="models" aria-labelledby="models-title" data-range>
+      <div class="container">
+        <div class="range__head" data-reveal>
+          <p class="eyebrow">More from Changan</p>
+          <h2 class="section-title" id="models-title">Other Changan models.</h2>
+          <p class="range__intro">12 more Changan models, from city sedans to a tough pick-up. Choose one to see it inside and out.</p>
         </div>
 
         <div class="range__filters" role="group" aria-label="Filter models by body type" data-reveal>
-          <button class="range-filter" type="button" aria-pressed="true" data-filter="All"><span class="range-filter__dot" aria-hidden="true"></span>All<span class="range-filter__n">7</span></button>
+          <button class="range-filter" type="button" aria-pressed="true" data-filter="All"><span class="range-filter__dot" aria-hidden="true"></span>All<span class="range-filter__n">12</span></button>
           <button class="range-filter" type="button" aria-pressed="false" data-filter="Sedan"><span class="range-filter__dot" aria-hidden="true"></span>Sedan<span class="range-filter__n">3</span></button>
-          <button class="range-filter" type="button" aria-pressed="false" data-filter="SUV"><span class="range-filter__dot" aria-hidden="true"></span>SUV<span class="range-filter__n">3</span></button>
+          <button class="range-filter" type="button" aria-pressed="false" data-filter="SUV"><span class="range-filter__dot" aria-hidden="true"></span>SUV<span class="range-filter__n">8</span></button>
           <button class="range-filter" type="button" aria-pressed="false" data-filter="Pick-up"><span class="range-filter__dot" aria-hidden="true"></span>Pick-up<span class="range-filter__n">1</span></button>
         </div>
 
@@ -214,6 +446,61 @@
                 <span class="model-card__foot">Compact city SUV</span>
               </button>
             </li>
+            <li class="model-card-wrap" data-type="SUV">
+              <button class="model-card" type="button" aria-pressed="false" data-model="cs55-plus">
+                <span class="model-card__text">
+                  <span class="model-card__now">Currently viewing</span>
+                  <span class="model-card__name">CS55 Plus</span>
+                  <span class="model-card__tag">SUV</span>
+                </span>
+                <span class="model-card__media"><img src="assets/images/changan/cs55-plus/01-card.png" width="1100" height="544" loading="lazy" alt=""></span>
+                <span class="model-card__foot">Sporty mid-size SUV</span>
+              </button>
+            </li>
+            <li class="model-card-wrap" data-type="SUV">
+              <button class="model-card" type="button" aria-pressed="false" data-model="uni-s">
+                <span class="model-card__text">
+                  <span class="model-card__now">Currently viewing</span>
+                  <span class="model-card__name">UNI-S</span>
+                  <span class="model-card__tag">SUV</span>
+                </span>
+                <span class="model-card__media"><img src="assets/images/changan/uni-s/01-card.png" width="1043" height="488" loading="lazy" alt=""></span>
+                <span class="model-card__foot">Premium mid-size SUV</span>
+              </button>
+            </li>
+            <li class="model-card-wrap" data-type="SUV">
+              <button class="model-card" type="button" aria-pressed="false" data-model="uni-k">
+                <span class="model-card__text">
+                  <span class="model-card__now">Currently viewing</span>
+                  <span class="model-card__name">UNI-K</span>
+                  <span class="model-card__tag">SUV</span>
+                </span>
+                <span class="model-card__media"><img src="assets/images/changan/uni-k/01-card.png" width="996" height="614" loading="lazy" alt=""></span>
+                <span class="model-card__foot">Premium large SUV</span>
+              </button>
+            </li>
+            <li class="model-card-wrap" data-type="SUV">
+              <button class="model-card" type="button" aria-pressed="false" data-model="uni-t">
+                <span class="model-card__text">
+                  <span class="model-card__now">Currently viewing</span>
+                  <span class="model-card__name">UNI-T SVP</span>
+                  <span class="model-card__tag">SUV</span>
+                </span>
+                <span class="model-card__media"><img src="assets/images/changan/uni-t/01-card.png" width="992" height="447" loading="lazy" alt=""></span>
+                <span class="model-card__foot">Sport coupe SUV</span>
+              </button>
+            </li>
+            <li class="model-card-wrap" data-type="SUV">
+              <button class="model-card" type="button" aria-pressed="false" data-model="x7">
+                <span class="model-card__text">
+                  <span class="model-card__now">Currently viewing</span>
+                  <span class="model-card__name">X7</span>
+                  <span class="model-card__tag">SUV</span>
+                </span>
+                <span class="model-card__media"><img src="assets/images/changan/x7/01-card.png" width="1100" height="596" loading="lazy" alt=""></span>
+                <span class="model-card__foot">Seven-seat family SUV</span>
+              </button>
+            </li>
             <li class="model-card-wrap" data-type="Pick-up">
               <button class="model-card" type="button" aria-pressed="false" data-model="hunter-plus">
                 <span class="model-card__text">
@@ -262,218 +549,18 @@
           </div>
           <div class="viewer__foot">
             <div class="viewer__options" data-viewer-options></div>
-            <a class="btn viewer__cta" href="https://mikanomotors.com/cars/eado-plus" data-viewer-cta><span>View the EADO Plus</span><svg class="btn__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="btn viewer__cta" href="https://mikanomotors.com/page/book-test-drive" data-viewer-cta><span>Test drive the EADO Plus</span><svg class="btn__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           </div>
         </div>
       </div>
 
-      <dialog class="lightbox" aria-label="Changan photos" data-lightbox>
-        <div class="lightbox__frame">
-          <img class="lightbox__img" src="" alt="" data-lightbox-img>
-          <p class="lightbox__count" aria-live="polite" data-lightbox-count></p>
-        </div>
-        <button class="lightbox__btn lightbox__close" type="button" aria-label="Close photos" data-lightbox-close>
-          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-        </button>
-        <button class="lightbox__btn lightbox__prev" type="button" aria-label="Previous photo" data-lightbox-prev>
-          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-        <button class="lightbox__btn lightbox__next" type="button" aria-label="Next photo" data-lightbox-next>
-          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-      </dialog>
 
-      <script type="application/json" data-range-data>[{"key":"eado-plus","name":"EADO Plus","full":"Changan EADO Plus","type":"Sedan","tagline":"Sleek family sedan","href":"https://mikanomotors.com/cars/eado-plus","card":{"src":"assets/images/changan/eado-plus/01-card.png","w":1089,"h":593},"colours":[{"name":"Silver","hex":"#c3c6c9","images":[{"src":"assets/images/changan-eado-plus-showroom.webp","w":1800,"h":1200,"alt":"Silver Changan EADO Plus"},{"src":"assets/images/changan/eado-plus/07.jpg","w":1600,"h":899,"alt":"Silver Changan EADO Plus"},{"src":"assets/images/changan/eado-plus/02.jpg","w":1600,"h":899,"alt":"Silver Changan EADO Plus"},{"src":"assets/images/changan/eado-plus/03.jpg","w":1600,"h":899,"alt":"Silver Changan EADO Plus"},{"src":"assets/images/changan/eado-plus/x141.jpg","w":1600,"h":1280,"alt":"Silver Changan EADO Plus"},{"src":"assets/images/changan/eado-plus/06.jpg","w":1600,"h":899,"alt":"Silver Changan EADO Plus"}]}],"interior":[{"src":"assets/images/changan/eado-plus/05.jpg","w":1600,"h":1280,"alt":"Changan EADO Plus interior"}],"wheels":[{"src":"assets/images/changan/eado-plus/04.jpg","w":1600,"h":899,"alt":"Changan EADO Plus wheel"}],"engine":[]},{"key":"eado-elite","name":"EADO Elite","full":"Changan EADO Elite","type":"Sedan","tagline":"Smart, efficient sedan","href":"https://mikanomotors.com/cars/changan-eado-elite-nigeria","card":{"src":"assets/images/changan/eado-elite/01-card.png","w":480,"h":239},"colours":[{"name":"Black","hex":"#1d1e20","images":[{"src":"assets/images/changan-eado.webp","w":1800,"h":1200,"alt":"Black Changan EADO Elite"},{"src":"assets/images/changan/eado-elite/10.jpg","w":1600,"h":567,"alt":"Black Changan EADO Elite"}]},{"name":"White","hex":"#f2f2ef","images":[{"src":"assets/images/changan/eado-elite/x024.jpg","w":1250,"h":703,"alt":"White Changan EADO Elite"},{"src":"assets/images/changan/eado-elite/x048.jpg","w":1250,"h":703,"alt":"White Changan EADO Elite"},{"src":"assets/images/changan/eado-elite/x041.jpg","w":1250,"h":703,"alt":"White Changan EADO Elite"},{"src":"assets/images/changan/eado-elite/x052.jpg","w":1250,"h":703,"alt":"White Changan EADO Elite"},{"src":"assets/images/changan/eado-elite/x047.jpg","w":1250,"h":703,"alt":"White Changan EADO Elite"}]},{"name":"Teal Grey","hex":"#3f5257","images":[{"src":"assets/images/changan/eado-elite/x011.jpg","w":1600,"h":983,"alt":"Teal Grey Changan EADO Elite"},{"src":"assets/images/changan/eado-elite/x018.jpg","w":1600,"h":900,"alt":"Teal Grey Changan EADO Elite"},{"src":"assets/images/changan/eado-elite/x016.jpg","w":1600,"h":900,"alt":"Teal Grey Changan EADO Elite"},{"src":"assets/images/changan/eado-elite/x015.jpg","w":1600,"h":900,"alt":"Teal Grey Changan EADO Elite"},{"src":"assets/images/changan/eado-elite/x019.jpg","w":1600,"h":900,"alt":"Teal Grey Changan EADO Elite"}]},{"name":"Silver","hex":"#c3c6c9","images":[{"src":"assets/images/changan/eado-elite/02.jpg","w":1600,"h":567,"alt":"Silver Changan EADO Elite"},{"src":"assets/images/changan/eado-elite/09.jpg","w":1600,"h":567,"alt":"Silver Changan EADO Elite"},{"src":"assets/images/changan/eado-elite/00.jpg","w":1600,"h":567,"alt":"Silver Changan EADO Elite"}]}],"interior":[{"src":"assets/images/changan/eado-elite/05.jpg","w":1600,"h":900,"alt":"Changan EADO Elite interior"},{"src":"assets/images/changan/eado-elite/03.jpg","w":1600,"h":567,"alt":"Changan EADO Elite interior"},{"src":"assets/images/changan/eado-elite/06.jpg","w":1485,"h":1059,"alt":"Changan EADO Elite interior"},{"src":"assets/images/changan/eado-elite/07.jpg","w":1280,"h":760,"alt":"Changan EADO Elite interior"},{"src":"assets/images/changan/eado-elite/08.jpg","w":1600,"h":900,"alt":"Changan EADO Elite interior"},{"src":"assets/images/changan/eado-elite/x017.jpg","w":1600,"h":900,"alt":"Changan EADO Elite interior"}],"wheels":[],"engine":[]},{"key":"eado-ev","name":"EADO EV","full":"Changan EADO EV","type":"Sedan","tagline":"All-electric sedan","href":"https://mikanomotors.com/cars/changan-eado-ev","card":{"src":"assets/images/changan/eado-ev/01-card.png","w":1100,"h":464},"colours":[{"name":"Graphite","hex":"#4b5057","images":[{"src":"assets/images/changan-eado-ev.webp","w":1800,"h":1200,"alt":"Graphite Changan EADO EV"},{"src":"assets/images/changan/eado-ev/x003.jpg","w":1600,"h":899,"alt":"Graphite Changan EADO EV"},{"src":"assets/images/changan/eado-ev/x002.jpg","w":1600,"h":899,"alt":"Graphite Changan EADO EV"},{"src":"assets/images/changan/eado-ev/04.jpg","w":1600,"h":899,"alt":"Graphite Changan EADO EV"}]},{"name":"Silver","hex":"#c3c6c9","images":[{"src":"assets/images/changan/eado-ev/07.jpg","w":1600,"h":899,"alt":"Silver Changan EADO EV"},{"src":"assets/images/changan/eado-ev/06.jpg","w":1600,"h":899,"alt":"Silver Changan EADO EV"}]}],"interior":[{"src":"assets/images/changan/eado-ev/02.jpg","w":1600,"h":899,"alt":"Changan EADO EV interior"},{"src":"assets/images/changan/eado-ev/03.jpg","w":1600,"h":1011,"alt":"Changan EADO EV interior"},{"src":"assets/images/changan/eado-ev/05.jpg","w":1600,"h":1280,"alt":"Changan EADO EV interior"}],"wheels":[],"engine":[]},{"key":"cs35-plus","name":"CS35 Plus","full":"Changan CS35 Plus","type":"SUV","tagline":"Compact family SUV","href":"https://mikanomotors.com/cars/cs35-plus","card":{"src":"assets/images/changan/cs35-plus/01-card.png","w":955,"h":567},"colours":[{"name":"Grey","hex":"#6f7377","images":[{"src":"assets/images/changan-cs35-plus.webp","w":1800,"h":1200,"alt":"Grey Changan CS35 Plus"},{"src":"assets/images/changan/cs35-plus/x164.jpg","w":1600,"h":845,"alt":"Grey Changan CS35 Plus"},{"src":"assets/images/changan/cs35-plus/02.jpg","w":1225,"h":538,"alt":"Grey Changan CS35 Plus"},{"src":"assets/images/changan/cs35-plus/06.jpg","w":1225,"h":538,"alt":"Grey Changan CS35 Plus"},{"src":"assets/images/changan/cs35-plus/x163.jpg","w":1600,"h":1011,"alt":"Grey Changan CS35 Plus"},{"src":"assets/images/changan/cs35-plus/04.jpg","w":1600,"h":845,"alt":"Grey Changan CS35 Plus"},{"src":"assets/images/changan/cs35-plus/05.jpg","w":1600,"h":1011,"alt":"Grey Changan CS35 Plus"}]},{"name":"Blue","hex":"#1f5fb0","images":[{"src":"assets/images/changan/cs35-plus/x157.png","w":563,"h":473,"alt":"Blue Changan CS35 Plus"},{"src":"assets/images/changan/cs35-plus/x158.png","w":589,"h":484,"alt":"Blue Changan CS35 Plus"},{"src":"assets/images/changan/cs35-plus/x159.png","w":505,"h":486,"alt":"Blue Changan CS35 Plus"}]}],"interior":[{"src":"assets/images/changan/cs35-plus/03.jpg","w":1600,"h":926,"alt":"Changan CS35 Plus interior"},{"src":"assets/images/changan/cs35-plus/08.jpg","w":1225,"h":538,"alt":"Changan CS35 Plus interior"},{"src":"assets/images/changan/cs35-plus/12.jpg","w":1225,"h":538,"alt":"Changan CS35 Plus interior"},{"src":"assets/images/changan/cs35-plus/13.jpg","w":1600,"h":1050,"alt":"Changan CS35 Plus interior"}],"wheels":[{"src":"assets/images/changan/cs35-plus/09.jpg","w":1600,"h":1031,"alt":"Changan CS35 Plus wheel"}],"engine":[{"src":"assets/images/changan/cs35-plus/07.jpg","w":1225,"h":538,"alt":"Changan CS35 Plus engine"},{"src":"assets/images/changan/cs35-plus/10.jpg","w":1600,"h":983,"alt":"Changan CS35 Plus engine"}]},{"key":"cs55-pro","name":"CS55 Pro","full":"Changan CS55 Pro","type":"SUV","tagline":"Coupe-styled mid-size SUV","href":"https://mikanomotors.com/cars/cs55-luxury-pro","card":{"src":"assets/images/changan/cs55-pro/01-card.png","w":480,"h":222},"colours":[{"name":"Grey","hex":"#6f7377","images":[{"src":"assets/images/changan-cs55-pro-showroom.webp","w":1800,"h":1200,"alt":"Grey Changan CS55 Pro"},{"src":"assets/images/changan/cs55-pro/x083.jpg","w":1600,"h":900,"alt":"Grey Changan CS55 Pro"},{"src":"assets/images/changan/cs55-pro/x084.jpg","w":1600,"h":900,"alt":"Grey Changan CS55 Pro"},{"src":"assets/images/changan/cs55-pro/x077.jpg","w":1600,"h":900,"alt":"Grey Changan CS55 Pro"},{"src":"assets/images/changan/cs55-pro/x066.jpg","w":1600,"h":900,"alt":"Grey Changan CS55 Pro"},{"src":"assets/images/changan/cs55-pro/x081.jpg","w":1600,"h":900,"alt":"Grey Changan CS55 Pro"}]},{"name":"Black","hex":"#1d1e20","images":[{"src":"assets/images/changan/cs55-pro/05.jpg","w":1600,"h":1368,"alt":"Black Changan CS55 Pro"},{"src":"assets/images/changan/cs55-pro/x086.jpg","w":960,"h":1280,"alt":"Black Changan CS55 Pro"},{"src":"assets/images/changan/cs55-pro/x085.jpg","w":960,"h":1280,"alt":"Black Changan CS55 Pro"},{"src":"assets/images/changan/cs55-pro/x071.jpg","w":1600,"h":2000,"alt":"Black Changan CS55 Pro"}]},{"name":"White","hex":"#f2f2ef","images":[{"src":"assets/images/changan/cs55-pro/x082.jpg","w":1600,"h":900,"alt":"White Changan CS55 Pro"}]}],"interior":[{"src":"assets/images/changan/cs55-pro/02.jpg","w":1600,"h":1089,"alt":"Changan CS55 Pro interior"},{"src":"assets/images/changan/cs55-pro/03.jpg","w":1600,"h":996,"alt":"Changan CS55 Pro interior"},{"src":"assets/images/changan/cs55-pro/04.jpg","w":1600,"h":1067,"alt":"Changan CS55 Pro interior"},{"src":"assets/images/changan/cs55-pro/06.jpg","w":1600,"h":1067,"alt":"Changan CS55 Pro interior"},{"src":"assets/images/changan/cs55-pro/07.jpg","w":1600,"h":1066,"alt":"Changan CS55 Pro interior"},{"src":"assets/images/changan/cs55-pro/08.jpg","w":1600,"h":968,"alt":"Changan CS55 Pro interior"},{"src":"assets/images/changan/cs55-pro/10.jpg","w":1600,"h":956,"alt":"Changan CS55 Pro interior"}],"wheels":[],"engine":[]},{"key":"cs15","name":"CS15","full":"Changan CS15","type":"SUV","tagline":"Compact city SUV","href":"https://mikanomotors.com/cars/changan-cs15-nigeria","card":{"src":"assets/images/changan/cs15/01-card.png","w":662,"h":359},"colours":[{"name":"Black","hex":"#1d1e20","images":[{"src":"assets/images/changan-cs15.webp","w":1800,"h":1200,"alt":"Black Changan CS15"},{"src":"assets/images/changan/cs15/04.jpg","w":1080,"h":720,"alt":"Black Changan CS15"},{"src":"assets/images/changan/cs15/03.jpg","w":1080,"h":720,"alt":"Black Changan CS15"}]},{"name":"Orange","hex":"#cf6a22","images":[{"src":"assets/images/changan/cs15/x105.jpg","w":1600,"h":1120,"alt":"Orange Changan CS15"},{"src":"assets/images/changan/cs15/x113.jpg","w":1600,"h":985,"alt":"Orange Changan CS15"},{"src":"assets/images/changan/cs15/x104.jpg","w":1600,"h":1220,"alt":"Orange Changan CS15"},{"src":"assets/images/changan/cs15/x115.jpg","w":1600,"h":844,"alt":"Orange Changan CS15"},{"src":"assets/images/changan/cs15/x116.jpg","w":1600,"h":1120,"alt":"Orange Changan CS15"},{"src":"assets/images/changan/cs15/x112.jpg","w":1600,"h":1024,"alt":"Orange Changan CS15"},{"src":"assets/images/changan/cs15/x103.png","w":963,"h":583,"alt":"Orange Changan CS15"}]},{"name":"White","hex":"#f2f2ef","images":[{"src":"assets/images/changan/cs15/05.jpg","w":1600,"h":982,"alt":"White Changan CS15"},{"src":"assets/images/changan/cs15/13.jpg","w":1600,"h":982,"alt":"White Changan CS15"},{"src":"assets/images/changan/cs15/x091.jpg","w":1599,"h":1999,"alt":"White Changan CS15"}]},{"name":"Silver","hex":"#c3c6c9","images":[{"src":"assets/images/changan/cs15/02.jpg","w":1080,"h":722,"alt":"Silver Changan CS15"}]}],"interior":[{"src":"assets/images/changan/cs15/06.jpg","w":1600,"h":893,"alt":"Changan CS15 interior"},{"src":"assets/images/changan/cs15/07.jpg","w":1600,"h":1018,"alt":"Changan CS15 interior"},{"src":"assets/images/changan/cs15/08.jpg","w":1600,"h":1067,"alt":"Changan CS15 interior"},{"src":"assets/images/changan/cs15/10.jpg","w":1600,"h":1045,"alt":"Changan CS15 interior"},{"src":"assets/images/changan/cs15/11.jpg","w":1600,"h":1209,"alt":"Changan CS15 interior"}],"wheels":[{"src":"assets/images/changan/cs15/x111.jpg","w":1600,"h":1067,"alt":"Changan CS15 wheel"}],"engine":[]},{"key":"hunter-plus","name":"Hunter Plus","full":"Changan Hunter Plus","type":"Pick-up","tagline":"Double-cab pick-up","href":"https://mikanomotors.com/cars/changan-hunter-plus-nigeria--","card":{"src":"assets/images/changan/hunter-plus/01-card.png","w":480,"h":219},"colours":[{"name":"Grey","hex":"#6f7377","images":[{"src":"assets/images/changan-pickup.webp","w":1800,"h":1200,"alt":"Grey Changan Hunter Plus"},{"src":"assets/images/changan/hunter-plus/x134.jpg","w":1600,"h":1200,"alt":"Grey Changan Hunter Plus"},{"src":"assets/images/changan/hunter-plus/x135.jpg","w":1600,"h":1200,"alt":"Grey Changan Hunter Plus"},{"src":"assets/images/changan/hunter-plus/05.jpg","w":1280,"h":719,"alt":"Grey Changan Hunter Plus"},{"src":"assets/images/changan/hunter-plus/x123.jpg","w":1280,"h":719,"alt":"Grey Changan Hunter Plus"},{"src":"assets/images/changan/hunter-plus/x118.jpg","w":1280,"h":719,"alt":"Grey Changan Hunter Plus"},{"src":"assets/images/changan/hunter-plus/x133.jpg","w":1600,"h":1200,"alt":"Grey Changan Hunter Plus"}]}],"interior":[{"src":"assets/images/changan/hunter-plus/02.jpg","w":1280,"h":719,"alt":"Changan Hunter Plus interior"},{"src":"assets/images/changan/hunter-plus/04.jpg","w":1280,"h":719,"alt":"Changan Hunter Plus interior"}],"wheels":[],"engine":[]}]</script>
+      <script type="application/json" data-range-data>[{"key":"eado-plus","name":"EADO Plus","full":"Changan EADO Plus","type":"Sedan","tagline":"Sleek family sedan","card":{"src":"assets/images/changan/eado-plus/01-card.png","w":1089,"h":593},"colours":[{"name":"Silver","hex":"#c3c6c9","images":[{"src":"assets/images/changan-eado-plus-showroom.webp","w":1800,"h":1200,"alt":"Silver Changan EADO Plus"},{"src":"assets/images/changan/eado-plus/07.jpg","w":1600,"h":899,"alt":"Silver Changan EADO Plus"},{"src":"assets/images/changan/eado-plus/02.jpg","w":1600,"h":899,"alt":"Silver Changan EADO Plus"},{"src":"assets/images/changan/eado-plus/03.jpg","w":1600,"h":899,"alt":"Silver Changan EADO Plus"},{"src":"assets/images/changan/eado-plus/x141.jpg","w":1600,"h":1280,"alt":"Silver Changan EADO Plus"},{"src":"assets/images/changan/eado-plus/06.jpg","w":1600,"h":899,"alt":"Silver Changan EADO Plus"}]}],"interior":[{"src":"assets/images/changan/eado-plus/05.jpg","w":1600,"h":1280,"alt":"Changan EADO Plus interior"}],"wheels":[{"src":"assets/images/changan/eado-plus/04.jpg","w":1600,"h":899,"alt":"Changan EADO Plus wheel"}],"engine":[]},{"key":"eado-elite","name":"EADO Elite","full":"Changan EADO Elite","type":"Sedan","tagline":"Smart, efficient sedan","card":{"src":"assets/images/changan/eado-elite/01-card.png","w":480,"h":239},"colours":[{"name":"Black","hex":"#1d1e20","images":[{"src":"assets/images/changan-eado.webp","w":1800,"h":1200,"alt":"Black Changan EADO Elite"},{"src":"assets/images/changan/eado-elite/10.jpg","w":1600,"h":567,"alt":"Black Changan EADO Elite"}]},{"name":"White","hex":"#f2f2ef","images":[{"src":"assets/images/changan/eado-elite/x024.jpg","w":1250,"h":703,"alt":"White Changan EADO Elite"},{"src":"assets/images/changan/eado-elite/x048.jpg","w":1250,"h":703,"alt":"White Changan EADO Elite"},{"src":"assets/images/changan/eado-elite/x041.jpg","w":1250,"h":703,"alt":"White Changan EADO Elite"},{"src":"assets/images/changan/eado-elite/x052.jpg","w":1250,"h":703,"alt":"White Changan EADO Elite"},{"src":"assets/images/changan/eado-elite/x047.jpg","w":1250,"h":703,"alt":"White Changan EADO Elite"}]},{"name":"Teal Grey","hex":"#3f5257","images":[{"src":"assets/images/changan/eado-elite/x011.jpg","w":1600,"h":983,"alt":"Teal Grey Changan EADO Elite"},{"src":"assets/images/changan/eado-elite/x018.jpg","w":1600,"h":900,"alt":"Teal Grey Changan EADO Elite"},{"src":"assets/images/changan/eado-elite/x016.jpg","w":1600,"h":900,"alt":"Teal Grey Changan EADO Elite"},{"src":"assets/images/changan/eado-elite/x015.jpg","w":1600,"h":900,"alt":"Teal Grey Changan EADO Elite"},{"src":"assets/images/changan/eado-elite/x019.jpg","w":1600,"h":900,"alt":"Teal Grey Changan EADO Elite"}]},{"name":"Silver","hex":"#c3c6c9","images":[{"src":"assets/images/changan/eado-elite/02.jpg","w":1600,"h":567,"alt":"Silver Changan EADO Elite"},{"src":"assets/images/changan/eado-elite/09.jpg","w":1600,"h":567,"alt":"Silver Changan EADO Elite"},{"src":"assets/images/changan/eado-elite/00.jpg","w":1600,"h":567,"alt":"Silver Changan EADO Elite"}]}],"interior":[{"src":"assets/images/changan/eado-elite/05.jpg","w":1600,"h":900,"alt":"Changan EADO Elite interior"},{"src":"assets/images/changan/eado-elite/03.jpg","w":1600,"h":567,"alt":"Changan EADO Elite interior"},{"src":"assets/images/changan/eado-elite/06.jpg","w":1485,"h":1059,"alt":"Changan EADO Elite interior"},{"src":"assets/images/changan/eado-elite/07.jpg","w":1280,"h":760,"alt":"Changan EADO Elite interior"},{"src":"assets/images/changan/eado-elite/08.jpg","w":1600,"h":900,"alt":"Changan EADO Elite interior"},{"src":"assets/images/changan/eado-elite/x017.jpg","w":1600,"h":900,"alt":"Changan EADO Elite interior"}],"wheels":[],"engine":[]},{"key":"eado-ev","name":"EADO EV","full":"Changan EADO EV","type":"Sedan","tagline":"All-electric sedan","card":{"src":"assets/images/changan/eado-ev/01-card.png","w":1100,"h":464},"colours":[{"name":"Graphite","hex":"#4b5057","images":[{"src":"assets/images/changan-eado-ev.webp","w":1800,"h":1200,"alt":"Graphite Changan EADO EV"},{"src":"assets/images/changan/eado-ev/x003.jpg","w":1600,"h":899,"alt":"Graphite Changan EADO EV"},{"src":"assets/images/changan/eado-ev/x002.jpg","w":1600,"h":899,"alt":"Graphite Changan EADO EV"},{"src":"assets/images/changan/eado-ev/04.jpg","w":1600,"h":899,"alt":"Graphite Changan EADO EV"}]},{"name":"Silver","hex":"#c3c6c9","images":[{"src":"assets/images/changan/eado-ev/07.jpg","w":1600,"h":899,"alt":"Silver Changan EADO EV"},{"src":"assets/images/changan/eado-ev/06.jpg","w":1600,"h":899,"alt":"Silver Changan EADO EV"}]}],"interior":[{"src":"assets/images/changan/eado-ev/02.jpg","w":1600,"h":899,"alt":"Changan EADO EV interior"},{"src":"assets/images/changan/eado-ev/03.jpg","w":1600,"h":1011,"alt":"Changan EADO EV interior"},{"src":"assets/images/changan/eado-ev/05.jpg","w":1600,"h":1280,"alt":"Changan EADO EV interior"}],"wheels":[],"engine":[]},{"key":"cs35-plus","name":"CS35 Plus","full":"Changan CS35 Plus","type":"SUV","tagline":"Compact family SUV","card":{"src":"assets/images/changan/cs35-plus/01-card.png","w":955,"h":567},"colours":[{"name":"Grey","hex":"#6f7377","images":[{"src":"assets/images/changan-cs35-plus.webp","w":1800,"h":1200,"alt":"Grey Changan CS35 Plus"},{"src":"assets/images/changan/cs35-plus/x164.jpg","w":1600,"h":845,"alt":"Grey Changan CS35 Plus"},{"src":"assets/images/changan/cs35-plus/02.jpg","w":1225,"h":538,"alt":"Grey Changan CS35 Plus"},{"src":"assets/images/changan/cs35-plus/06.jpg","w":1225,"h":538,"alt":"Grey Changan CS35 Plus"},{"src":"assets/images/changan/cs35-plus/x163.jpg","w":1600,"h":1011,"alt":"Grey Changan CS35 Plus"},{"src":"assets/images/changan/cs35-plus/04.jpg","w":1600,"h":845,"alt":"Grey Changan CS35 Plus"},{"src":"assets/images/changan/cs35-plus/05.jpg","w":1600,"h":1011,"alt":"Grey Changan CS35 Plus"}]},{"name":"Blue","hex":"#1f5fb0","images":[{"src":"assets/images/changan/cs35-plus/x157.png","w":563,"h":473,"alt":"Blue Changan CS35 Plus"},{"src":"assets/images/changan/cs35-plus/x158.png","w":589,"h":484,"alt":"Blue Changan CS35 Plus"},{"src":"assets/images/changan/cs35-plus/x159.png","w":505,"h":486,"alt":"Blue Changan CS35 Plus"}]}],"interior":[{"src":"assets/images/changan/cs35-plus/03.jpg","w":1600,"h":926,"alt":"Changan CS35 Plus interior"},{"src":"assets/images/changan/cs35-plus/08.jpg","w":1225,"h":538,"alt":"Changan CS35 Plus interior"},{"src":"assets/images/changan/cs35-plus/12.jpg","w":1225,"h":538,"alt":"Changan CS35 Plus interior"},{"src":"assets/images/changan/cs35-plus/13.jpg","w":1600,"h":1050,"alt":"Changan CS35 Plus interior"}],"wheels":[{"src":"assets/images/changan/cs35-plus/09.jpg","w":1600,"h":1031,"alt":"Changan CS35 Plus wheel"}],"engine":[{"src":"assets/images/changan/cs35-plus/07.jpg","w":1225,"h":538,"alt":"Changan CS35 Plus engine"},{"src":"assets/images/changan/cs35-plus/10.jpg","w":1600,"h":983,"alt":"Changan CS35 Plus engine"}]},{"key":"cs55-pro","name":"CS55 Pro","full":"Changan CS55 Pro","type":"SUV","tagline":"Coupe-styled mid-size SUV","card":{"src":"assets/images/changan/cs55-pro/01-card.png","w":480,"h":222},"colours":[{"name":"Grey","hex":"#6f7377","images":[{"src":"assets/images/changan-cs55-pro-showroom.webp","w":1800,"h":1200,"alt":"Grey Changan CS55 Pro"},{"src":"assets/images/changan/cs55-pro/x083.jpg","w":1600,"h":900,"alt":"Grey Changan CS55 Pro"},{"src":"assets/images/changan/cs55-pro/x084.jpg","w":1600,"h":900,"alt":"Grey Changan CS55 Pro"},{"src":"assets/images/changan/cs55-pro/x077.jpg","w":1600,"h":900,"alt":"Grey Changan CS55 Pro"},{"src":"assets/images/changan/cs55-pro/x066.jpg","w":1600,"h":900,"alt":"Grey Changan CS55 Pro"},{"src":"assets/images/changan/cs55-pro/x081.jpg","w":1600,"h":900,"alt":"Grey Changan CS55 Pro"}]},{"name":"Black","hex":"#1d1e20","images":[{"src":"assets/images/changan/cs55-pro/05.jpg","w":1600,"h":1368,"alt":"Black Changan CS55 Pro"},{"src":"assets/images/changan/cs55-pro/x086.jpg","w":960,"h":1280,"alt":"Black Changan CS55 Pro"},{"src":"assets/images/changan/cs55-pro/x085.jpg","w":960,"h":1280,"alt":"Black Changan CS55 Pro"},{"src":"assets/images/changan/cs55-pro/x071.jpg","w":1600,"h":2000,"alt":"Black Changan CS55 Pro"}]},{"name":"White","hex":"#f2f2ef","images":[{"src":"assets/images/changan/cs55-pro/x082.jpg","w":1600,"h":900,"alt":"White Changan CS55 Pro"}]}],"interior":[{"src":"assets/images/changan/cs55-pro/02.jpg","w":1600,"h":1089,"alt":"Changan CS55 Pro interior"},{"src":"assets/images/changan/cs55-pro/03.jpg","w":1600,"h":996,"alt":"Changan CS55 Pro interior"},{"src":"assets/images/changan/cs55-pro/04.jpg","w":1600,"h":1067,"alt":"Changan CS55 Pro interior"},{"src":"assets/images/changan/cs55-pro/06.jpg","w":1600,"h":1067,"alt":"Changan CS55 Pro interior"},{"src":"assets/images/changan/cs55-pro/07.jpg","w":1600,"h":1066,"alt":"Changan CS55 Pro interior"},{"src":"assets/images/changan/cs55-pro/08.jpg","w":1600,"h":968,"alt":"Changan CS55 Pro interior"},{"src":"assets/images/changan/cs55-pro/10.jpg","w":1600,"h":956,"alt":"Changan CS55 Pro interior"}],"wheels":[],"engine":[]},{"key":"cs15","name":"CS15","full":"Changan CS15","type":"SUV","tagline":"Compact city SUV","card":{"src":"assets/images/changan/cs15/01-card.png","w":662,"h":359},"colours":[{"name":"Black","hex":"#1d1e20","images":[{"src":"assets/images/changan-cs15.webp","w":1800,"h":1200,"alt":"Black Changan CS15"},{"src":"assets/images/changan/cs15/04.jpg","w":1080,"h":720,"alt":"Black Changan CS15"},{"src":"assets/images/changan/cs15/03.jpg","w":1080,"h":720,"alt":"Black Changan CS15"}]},{"name":"Orange","hex":"#cf6a22","images":[{"src":"assets/images/changan/cs15/x105.jpg","w":1600,"h":1120,"alt":"Orange Changan CS15"},{"src":"assets/images/changan/cs15/x113.jpg","w":1600,"h":985,"alt":"Orange Changan CS15"},{"src":"assets/images/changan/cs15/x104.jpg","w":1600,"h":1220,"alt":"Orange Changan CS15"},{"src":"assets/images/changan/cs15/x115.jpg","w":1600,"h":844,"alt":"Orange Changan CS15"},{"src":"assets/images/changan/cs15/x116.jpg","w":1600,"h":1120,"alt":"Orange Changan CS15"},{"src":"assets/images/changan/cs15/x112.jpg","w":1600,"h":1024,"alt":"Orange Changan CS15"},{"src":"assets/images/changan/cs15/x103.png","w":963,"h":583,"alt":"Orange Changan CS15"}]},{"name":"White","hex":"#f2f2ef","images":[{"src":"assets/images/changan/cs15/05.jpg","w":1600,"h":982,"alt":"White Changan CS15"},{"src":"assets/images/changan/cs15/13.jpg","w":1600,"h":982,"alt":"White Changan CS15"},{"src":"assets/images/changan/cs15/x091.jpg","w":1599,"h":1999,"alt":"White Changan CS15"}]},{"name":"Silver","hex":"#c3c6c9","images":[{"src":"assets/images/changan/cs15/02.jpg","w":1080,"h":722,"alt":"Silver Changan CS15"}]}],"interior":[{"src":"assets/images/changan/cs15/06.jpg","w":1600,"h":893,"alt":"Changan CS15 interior"},{"src":"assets/images/changan/cs15/07.jpg","w":1600,"h":1018,"alt":"Changan CS15 interior"},{"src":"assets/images/changan/cs15/08.jpg","w":1600,"h":1067,"alt":"Changan CS15 interior"},{"src":"assets/images/changan/cs15/10.jpg","w":1600,"h":1045,"alt":"Changan CS15 interior"},{"src":"assets/images/changan/cs15/11.jpg","w":1600,"h":1209,"alt":"Changan CS15 interior"}],"wheels":[{"src":"assets/images/changan/cs15/x111.jpg","w":1600,"h":1067,"alt":"Changan CS15 wheel"}],"engine":[]},{"key":"cs55-plus","name":"CS55 Plus","full":"Changan CS55 Plus","type":"SUV","tagline":"Sporty mid-size SUV","card":{"src":"assets/images/changan/cs55-plus/01-card.png","w":1100,"h":544},"colours":[{"name":"Black","hex":"#1d1e20","images":[{"src":"assets/images/changan/cs55-plus/01.png","w":1100,"h":544,"alt":"Black Changan CS55 Plus"},{"src":"assets/images/changan/cs55-plus/08.jpg","w":756,"h":1008,"alt":"Black Changan CS55 Plus"}]}],"interior":[{"src":"assets/images/changan/cs55-plus/03.jpg","w":756,"h":1008,"alt":"Changan CS55 Plus interior"},{"src":"assets/images/changan/cs55-plus/04.jpg","w":960,"h":1280,"alt":"Changan CS55 Plus interior"},{"src":"assets/images/changan/cs55-plus/05.jpg","w":1600,"h":900,"alt":"Changan CS55 Plus interior"},{"src":"assets/images/changan/cs55-plus/07.jpg","w":756,"h":1008,"alt":"Changan CS55 Plus interior"},{"src":"assets/images/changan/cs55-plus/11.png","w":1100,"h":699,"alt":"Changan CS55 Plus interior"}],"wheels":[],"engine":[]},{"key":"uni-s","name":"UNI-S","full":"Changan UNI-S","type":"SUV","tagline":"Premium mid-size SUV","card":{"src":"assets/images/changan/uni-s/01-card.png","w":1043,"h":488},"colours":[{"name":"Sand","hex":"#b7a387","images":[{"src":"assets/images/changan/uni-s/00.jpg","w":1600,"h":1066,"alt":"Sand Changan UNI-S"},{"src":"assets/images/changan/uni-s/01.png","w":1043,"h":488,"alt":"Sand Changan UNI-S"},{"src":"assets/images/changan/uni-s/02.jpg","w":1600,"h":1066,"alt":"Sand Changan UNI-S"},{"src":"assets/images/changan/uni-s/09.jpg","w":1600,"h":1066,"alt":"Sand Changan UNI-S"}]}],"interior":[{"src":"assets/images/changan/uni-s/03.jpg","w":1600,"h":1160,"alt":"Changan UNI-S interior"},{"src":"assets/images/changan/uni-s/04.jpg","w":1600,"h":1076,"alt":"Changan UNI-S interior"},{"src":"assets/images/changan/uni-s/05.jpg","w":1600,"h":1033,"alt":"Changan UNI-S interior"},{"src":"assets/images/changan/uni-s/06.jpg","w":1600,"h":1076,"alt":"Changan UNI-S interior"},{"src":"assets/images/changan/uni-s/07.jpg","w":1600,"h":1033,"alt":"Changan UNI-S interior"},{"src":"assets/images/changan/uni-s/08.jpg","w":1600,"h":990,"alt":"Changan UNI-S interior"}],"wheels":[],"engine":[]},{"key":"uni-k","name":"UNI-K","full":"Changan UNI-K","type":"SUV","tagline":"Premium large SUV","card":{"src":"assets/images/changan/uni-k/01-card.png","w":996,"h":614},"colours":[{"name":"Grey","hex":"#6f7377","images":[{"src":"assets/images/changan/uni-k/02.jpg","w":1600,"h":985,"alt":"Grey Changan UNI-K"},{"src":"assets/images/changan/uni-k/01.png","w":996,"h":614,"alt":"Grey Changan UNI-K"}]}],"interior":[{"src":"assets/images/changan/uni-k/03.jpg","w":1600,"h":869,"alt":"Changan UNI-K interior"},{"src":"assets/images/changan/uni-k/04.jpg","w":1600,"h":977,"alt":"Changan UNI-K interior"},{"src":"assets/images/changan/uni-k/05.jpg","w":1600,"h":875,"alt":"Changan UNI-K interior"},{"src":"assets/images/changan/uni-k/07.jpg","w":1600,"h":886,"alt":"Changan UNI-K interior"},{"src":"assets/images/changan/uni-k/08.jpg","w":1600,"h":948,"alt":"Changan UNI-K interior"},{"src":"assets/images/changan/uni-k/10.jpg","w":1600,"h":929,"alt":"Changan UNI-K interior"},{"src":"assets/images/changan/uni-k/11.jpg","w":1600,"h":1014,"alt":"Changan UNI-K interior"},{"src":"assets/images/changan/uni-k/09.jpg","w":1600,"h":1004,"alt":"Changan UNI-K interior"}],"wheels":[{"src":"assets/images/changan/uni-k/06.jpg","w":1600,"h":949,"alt":"Changan UNI-K wheel"}],"engine":[]},{"key":"uni-t","name":"UNI-T SVP","full":"Changan UNI-T SVP","type":"SUV","tagline":"Sport coupe SUV","card":{"src":"assets/images/changan/uni-t/01-card.png","w":992,"h":447},"colours":[{"name":"Grey","hex":"#6f7377","images":[{"src":"assets/images/changan/uni-t/02.jpg","w":1280,"h":800,"alt":"Grey Changan UNI-T SVP"},{"src":"assets/images/changan/uni-t/01.png","w":992,"h":447,"alt":"Grey Changan UNI-T SVP"},{"src":"assets/images/changan/uni-t/03.jpg","w":1280,"h":798,"alt":"Grey Changan UNI-T SVP"},{"src":"assets/images/changan/uni-t/08.jpg","w":1280,"h":785,"alt":"Grey Changan UNI-T SVP"}]}],"interior":[{"src":"assets/images/changan/uni-t/04.jpg","w":1280,"h":774,"alt":"Changan UNI-T SVP interior"},{"src":"assets/images/changan/uni-t/05.jpg","w":1280,"h":770,"alt":"Changan UNI-T SVP interior"},{"src":"assets/images/changan/uni-t/09.jpg","w":1280,"h":815,"alt":"Changan UNI-T SVP interior"},{"src":"assets/images/changan/uni-t/10.jpg","w":1280,"h":774,"alt":"Changan UNI-T SVP interior"},{"src":"assets/images/changan/uni-t/11.jpg","w":1280,"h":725,"alt":"Changan UNI-T SVP interior"}],"wheels":[{"src":"assets/images/changan/uni-t/07.jpg","w":1280,"h":837,"alt":"Changan UNI-T SVP wheel"}],"engine":[{"src":"assets/images/changan/uni-t/06.jpg","w":1280,"h":890,"alt":"Changan UNI-T SVP engine"}]},{"key":"x7","name":"X7","full":"Changan X7","type":"SUV","tagline":"Seven-seat family SUV","card":{"src":"assets/images/changan/x7/01-card.png","w":1100,"h":596},"colours":[{"name":"Grey","hex":"#6f7377","images":[{"src":"assets/images/changan/x7/10.jpg","w":1600,"h":899,"alt":"Grey Changan X7"},{"src":"assets/images/changan/x7/01.png","w":1100,"h":596,"alt":"Grey Changan X7"},{"src":"assets/images/changan/x7/02.jpg","w":1600,"h":899,"alt":"Grey Changan X7"},{"src":"assets/images/changan/x7/03.jpg","w":1600,"h":899,"alt":"Grey Changan X7"},{"src":"assets/images/changan/x7/08.jpg","w":1600,"h":899,"alt":"Grey Changan X7"},{"src":"assets/images/changan/x7/09.jpg","w":1600,"h":899,"alt":"Grey Changan X7"},{"src":"assets/images/changan/x7/04.jpg","w":1600,"h":978,"alt":"Grey Changan X7"}]}],"interior":[{"src":"assets/images/changan/x7/05.jpg","w":1600,"h":952,"alt":"Changan X7 interior"},{"src":"assets/images/changan/x7/06.jpg","w":1600,"h":899,"alt":"Changan X7 interior"},{"src":"assets/images/changan/x7/07.jpg","w":1600,"h":963,"alt":"Changan X7 interior"}],"wheels":[],"engine":[]},{"key":"hunter-plus","name":"Hunter Plus","full":"Changan Hunter Plus","type":"Pick-up","tagline":"Double-cab pick-up","card":{"src":"assets/images/changan/hunter-plus/01-card.png","w":480,"h":219},"colours":[{"name":"Grey","hex":"#6f7377","images":[{"src":"assets/images/changan-pickup.webp","w":1800,"h":1200,"alt":"Grey Changan Hunter Plus"},{"src":"assets/images/changan/hunter-plus/x134.jpg","w":1600,"h":1200,"alt":"Grey Changan Hunter Plus"},{"src":"assets/images/changan/hunter-plus/x135.jpg","w":1600,"h":1200,"alt":"Grey Changan Hunter Plus"},{"src":"assets/images/changan/hunter-plus/05.jpg","w":1280,"h":719,"alt":"Grey Changan Hunter Plus"},{"src":"assets/images/changan/hunter-plus/x123.jpg","w":1280,"h":719,"alt":"Grey Changan Hunter Plus"},{"src":"assets/images/changan/hunter-plus/x118.jpg","w":1280,"h":719,"alt":"Grey Changan Hunter Plus"},{"src":"assets/images/changan/hunter-plus/x133.jpg","w":1600,"h":1200,"alt":"Grey Changan Hunter Plus"}]}],"interior":[{"src":"assets/images/changan/hunter-plus/02.jpg","w":1280,"h":719,"alt":"Changan Hunter Plus interior"},{"src":"assets/images/changan/hunter-plus/04.jpg","w":1280,"h":719,"alt":"Changan Hunter Plus interior"}],"wheels":[],"engine":[]}]</script>
     </section>
 
-    <!-- ============ Highlights ============ -->
-    <section class="section highlights" id="highlights" aria-labelledby="highlights-title">
-      <div class="container">
-        <div data-reveal>
-          <p class="eyebrow eyebrow--red">Highlights</p>
-          <h2 class="section-title" id="highlights-title">Built for how Nigeria drives.</h2>
-        </div>
-
-        <div class="tabs" role="tablist" aria-label="Highlights" data-tabs data-reveal>
-          <button class="tab" type="button" role="tab" id="tab-performance" aria-controls="panel-performance" aria-selected="true">Performance</button>
-          <button class="tab" type="button" role="tab" id="tab-safety" aria-controls="panel-safety" aria-selected="false" tabindex="-1">Safety</button>
-          <button class="tab" type="button" role="tab" id="tab-technology" aria-controls="panel-technology" aria-selected="false" tabindex="-1">Technology</button>
-          <button class="tab" type="button" role="tab" id="tab-design" aria-controls="panel-design" aria-selected="false" tabindex="-1">Design</button>
-        </div>
-
-        <div class="tab-panel" role="tabpanel" id="panel-performance" aria-labelledby="tab-performance" tabindex="0">
-          <ul class="features" role="list">
-            <li class="feature">
-              <img class="feature__img feature__img--contain" src="assets/images/cs95/cs95-engine.jpg" width="652" height="474" loading="lazy" alt="">
-              <div class="feature__body"><h3>BlueWhale 2.0 litre turbo</h3><p>Direct injection and efficient combustion give 233 horsepower and 360 Nm of torque, with sensible fuel use.</p></div>
-            </li>
-            <li class="feature">
-              <img class="feature__img" src="assets/images/cs95/cs95-console.jpg" width="2000" height="1204" loading="lazy" alt="">
-              <div class="feature__body"><h3>Aisin six-speed automatic</h3><p>Smooth, consistent shifts, with four drive modes: Normal, Eco, Snow and Sport.</p></div>
-            </li>
-            <li class="feature">
-              <img class="feature__img" src="assets/images/cs95/cs95-exterior.jpg" width="2000" height="1173" loading="lazy" alt="">
-              <div class="feature__body"><h3>BorgWarner intelligent 4WD</h3><p>Shifts grip to where it is needed on mixed roads, with hill descent control for steep, loose ground.</p></div>
-            </li>
-          </ul>
-        </div>
-
-        <div class="tab-panel" role="tabpanel" id="panel-safety" aria-labelledby="tab-safety" tabindex="0" hidden>
-          <ul class="features" role="list">
-            <li class="feature">
-              <img class="feature__img" src="assets/images/cs95/cs95-airbags.jpg" width="1225" height="538" loading="lazy" alt="">
-              <div class="feature__body"><h3>Airbags all round</h3><p>Driver, passenger and front side airbags, plus one-piece curtain airbags for the front and rear rows.</p></div>
-            </li>
-            <li class="feature">
-              <img class="feature__img" src="assets/images/cs95/cs95-mirror.jpg" width="2000" height="1334" loading="lazy" alt="">
-              <div class="feature__body"><h3>Lane departure and emergency braking</h3><p>Warnings when you drift, and automatic braking that helps when traffic stops suddenly.</p></div>
-            </li>
-            <li class="feature">
-              <img class="feature__img" src="assets/images/cs95/cs95-cluster.jpg" width="2000" height="1205" loading="lazy" alt="">
-              <div class="feature__body"><h3>Parking help, front and rear</h3><p>Sensors at both ends and the LCDA reversing assist make tight Lagos parking easier.</p></div>
-            </li>
-          </ul>
-        </div>
-
-        <div class="tab-panel" role="tabpanel" id="panel-technology" aria-labelledby="tab-technology" tabindex="0" hidden>
-          <ul class="features" role="list">
-            <li class="feature">
-              <img class="feature__img" src="assets/images/cs95/cs95-cluster.jpg" width="2000" height="1205" loading="lazy" alt="">
-              <div class="feature__body"><h3>12.3 inch HD screens</h3><p>High-definition touch screens across the range keep the driver and the car connected.</p></div>
-            </li>
-            <li class="feature">
-              <img class="feature__img" src="assets/images/cs95/cs95-storage.jpg" width="2000" height="1235" loading="lazy" alt="">
-              <div class="feature__body"><h3>Adaptive cruise control</h3><p>Keeps a set gap to the car ahead, so long highway runs need less effort.</p></div>
-            </li>
-            <li class="feature">
-              <img class="feature__img" src="assets/images/cs95/cs95-cabin.jpg" width="2000" height="939" loading="lazy" alt="">
-              <div class="feature__body"><h3>In-Call connected car</h3><p>Changan's In-Call system links your phone and the car for calls, music and navigation.</p></div>
-            </li>
-          </ul>
-        </div>
-
-        <div class="tab-panel" role="tabpanel" id="panel-design" aria-labelledby="tab-design" tabindex="0" hidden>
-          <ul class="features" role="list">
-            <li class="feature">
-              <img class="feature__img" src="assets/images/cs95/cs95-headlight.jpg" width="2000" height="1263" loading="lazy" alt="">
-              <div class="feature__body"><h3>Butterfly-wing face</h3><p>A wide grille and sharp LED lights give the CS95 a clean, confident front.</p></div>
-            </li>
-            <li class="feature">
-              <img class="feature__img" src="assets/images/cs95/cs95-cabin.jpg" width="2000" height="939" loading="lazy" alt="">
-              <div class="feature__body"><h3>Panoramic skylight</h3><p>A large glass roof brings light into all three rows.</p></div>
-            </li>
-            <li class="feature">
-              <img class="feature__img" src="assets/images/cs95/cs95-storage.jpg" width="2000" height="1235" loading="lazy" alt="">
-              <div class="feature__body"><h3>Forest Air and Pioneer sound</h3><p>Air purification keeps the cabin fresh, and 10 Pioneer Hi-Fi speakers fill it with sound.</p></div>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ Specifications ============ -->
-    <section class="section specs" id="specs" aria-labelledby="specs-title">
-      <div class="container">
-        <div class="specs__head" data-reveal>
-          <div>
-            <p class="eyebrow eyebrow--red">Specifications</p>
-            <h2 class="section-title" id="specs-title">Every number, in one place.</h2>
-          </div>
-          <a class="btn" href="https://mikanomotors.com/page/get-quote">
-            <span>Request the brochure</span>
-            <svg class="btn__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
-        </div>
-
-        <div class="spec-groups">
-          <div class="spec-group" data-reveal>
-            <h3>Engine and drive</h3>
-            <dl>
-              <div><dt>Engine</dt><dd>BlueWhale 2.0 litre turbo petrol</dd></div>
-              <div><dt>Fuel delivery</dt><dd>Direct injection</dd></div>
-              <div><dt>Power</dt><dd>233 hp</dd></div>
-              <div><dt>Torque</dt><dd>360 Nm</dd></div>
-              <div><dt>Gearbox</dt><dd>Aisin 6-speed automatic</dd></div>
-              <div><dt>Drive</dt><dd>BorgWarner intelligent 4WD</dd></div>
-              <div><dt>Drive modes</dt><dd>Normal, Eco, Snow, Sport</dd></div>
-            </dl>
-          </div>
-          <div class="spec-group" data-reveal style="--reveal-delay: 80ms">
-            <h3>Safety and assistance</h3>
-            <dl>
-              <div><dt>ABS and brake force distribution</dt><dd>Yes</dd></div>
-              <div><dt>Hill hold and hill descent</dt><dd>Yes</dd></div>
-              <div><dt>Auto Hold</dt><dd>Yes</dd></div>
-              <div><dt>Lane departure warning</dt><dd>Yes</dd></div>
-              <div><dt>Emergency braking</dt><dd>Yes</dd></div>
-              <div><dt>Parking sensors</dt><dd>Front and rear</dd></div>
-              <div><dt>Airbags</dt><dd>Front, side and curtain</dd></div>
-            </dl>
-          </div>
-          <div class="spec-group" data-reveal style="--reveal-delay: 160ms">
-            <h3>Size and comfort</h3>
-            <dl>
-              <div><dt>Body</dt><dd>Full-size SUV</dd></div>
-              <div><dt>Seats</dt><dd>7</dd></div>
-              <div><dt>Screens</dt><dd>12.3 inch HD</dd></div>
-              <div><dt>Audio</dt><dd>10 Pioneer Hi-Fi speakers</dd></div>
-              <div><dt>Roof</dt><dd>Panoramic skylight</dd></div>
-              <div><dt>Air quality</dt><dd>Forest Air purification</dd></div>
-              <div><dt>Length, width, height</dt><dd class="is-tbc">To confirm</dd></div>
-            </dl>
-          </div>
-        </div>
-        <p class="specs__note">Figures marked "To confirm" are not published on Mikano's current site and would come from the CS95 brochure.</p>
-      </div>
-    </section>
-
-    <!-- ============ Included with every CS95 ============ -->
-    <section class="section included" id="ownership" aria-labelledby="included-title" data-theme="dark">
-      <div class="container">
-        <div data-reveal>
-          <p class="eyebrow eyebrow--red">Included with every CS95</p>
-          <h2 class="section-title" id="included-title">Bought from Mikano. Backed by Mikano.</h2>
-        </div>
-        <ul class="benefits benefits--four" role="list">
-          <li class="benefit" data-reveal>
-            <span class="benefit__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></span>
-            <h3 class="benefit__title">6 years or 200,000 km</h3>
-            <p class="benefit__text">Warranty cover on every Changan Mikano sells.</p>
-          </li>
-          <li class="benefit" data-reveal style="--reveal-delay: 80ms">
-            <span class="benefit__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg></span>
-            <h3 class="benefit__title">24/7 roadside help</h3>
-            <p class="benefit__text">One call for a flat tyre, a dead battery or worse.</p>
-          </li>
-          <li class="benefit" data-reveal style="--reveal-delay: 160ms">
-            <span class="benefit__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0 5 5L22 14l-8 8-2.3-2.3a4 4 0 0 0-5-5L4 12l8-8 2.7 2.3Z"/></svg></span>
-            <h3 class="benefit__title">Genuine parts and service</h3>
-            <p class="benefit__text">Trained technicians, and parts kept in stock.</p>
-          </li>
-          <li class="benefit" data-reveal style="--reveal-delay: 240ms">
-            <span class="benefit__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M2 10h20M16 15h2M6 6V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></span>
-            <h3 class="benefit__title">From 10% down</h3>
-            <p class="benefit__text">Payment plans through Mikano's finance partners.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ Finance teaser + similar models ============ -->
+    <!-- ============ Other brands ============ -->
     <section class="section similar" aria-labelledby="similar-title">
       <div class="container">
-        <div class="finance-band" data-reveal>
-          <div>
-            <p class="finance-band__kicker">Drive the CS95 home</p>
-            <p class="finance-band__title">Pay from 10% down</p>
-            <p class="finance-band__note">Spread the rest with Mikano's finance partners. Final terms are agreed with the finance team.</p>
-          </div>
-          <a class="btn finance-band__btn" href="https://mikanomotors.com/page/get-quote">
-            <span>Work out my payment</span>
-            <svg class="btn__icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
-        </div>
-
         <div class="similar__head" data-reveal>
           <div>
             <p class="eyebrow eyebrow--red">More from Mikano</p>
@@ -487,7 +574,7 @@
 
         <ul class="car-grid car-grid--three" role="list">
           <li data-reveal>
-            <a class="car-card" href="https://mikanomotors.com/brands/seo-slug-deepal-s07-reev-mikano-motors">
+            <div class="car-card car-card--soon">
               <span class="car-card__media"><img src="assets/images/deepal-s07-showroom.webp" width="1800" height="1200" loading="lazy" alt="White Deepal S07 under warm lights in a dark showroom"></span>
               <span class="car-card__body">
                 <span class="car-card__brand">Mikano brand</span>
@@ -495,11 +582,11 @@
                 <span class="car-card__desc">Electric SUVs with a range extender</span>
                 <span class="car-card__facts"><span><b>2</b>Models</span><span><b>S07 and G318</b>Line-up</span></span>
               </span>
-              <span class="car-card__arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            </a>
+              <span class="car-card__soon">Coming soon</span>
+            </div>
           </li>
           <li data-reveal style="--reveal-delay: 80ms">
-            <a class="car-card" href="https://mikanomotors.com/brands/maxus">
+            <div class="car-card car-card--soon">
               <span class="car-card__media"><img src="assets/images/maxus-d90-max-showroom.webp" width="1800" height="1200" loading="lazy" alt="Maxus D90 Max in a showroom"></span>
               <span class="car-card__body">
                 <span class="car-card__brand">Mikano brand</span>
@@ -507,20 +594,20 @@
                 <span class="car-card__desc">Big SUVs and hard-working pick-ups</span>
                 <span class="car-card__facts"><span><b>3</b>Models</span><span><b>D90 Max, D60 and T60</b>Line-up</span></span>
               </span>
-              <span class="car-card__arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            </a>
+              <span class="car-card__soon">Coming soon</span>
+            </div>
           </li>
           <li data-reveal style="--reveal-delay: 160ms">
-            <a class="car-card" href="https://mikanomotors.com/brands/zna">
-              <span class="car-card__media car-card__media--studio"><img src="assets/images/zna-rich-6-cutout.png" width="900" height="534" loading="lazy" alt="Blue ZNA Rich 6 double-cab pick-up"></span>
+            <div class="car-card car-card--soon">
+              <span class="car-card__media"><img src="assets/images/zna-rich-6.webp" width="1800" height="1200" loading="lazy" alt="Blue ZNA Rich 6 double-cab pick-up"></span>
               <span class="car-card__body">
                 <span class="car-card__brand">Mikano brand</span>
                 <span class="car-card__name">ZNA</span>
                 <span class="car-card__desc">A tough, proven pick-up</span>
                 <span class="car-card__facts"><span><b>1</b>Model</span><span><b>Rich 6</b>Line-up</span></span>
               </span>
-              <span class="car-card__arrow" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            </a>
+              <span class="car-card__soon">Coming soon</span>
+            </div>
           </li>
         </ul>
       </div>
@@ -528,7 +615,7 @@
   </main>
 
   <!-- ============ Footer ============ -->
-  <footer class="site-footer" data-theme="dark">
+  <footer class="site-footer" id="contact" data-theme="dark">
     <div class="container">
 
       <div class="footer-top">
@@ -571,29 +658,29 @@
           <div class="footer-col">
             <h2 class="footer-col__title">Brands</h2>
             <ul role="list">
-              <li><a href="https://mikanomotors.com/brands/changan-cars-nigeria">Changan</a></li>
-              <li><a href="https://mikanomotors.com/brands/seo-slug-deepal-s07-reev-mikano-motors">Deepal</a></li>
-              <li><a href="https://mikanomotors.com/brands/maxus">Maxus</a></li>
-              <li><a href="https://mikanomotors.com/brands/zna">ZNA</a></li>
+              <li><a href="changan-cs95.html">Changan</a></li>
+              <li><a href="index.html#brands">Deepal</a></li>
+              <li><a href="index.html#brands">Maxus</a></li>
+              <li><a href="index.html#brands">ZNA</a></li>
             </ul>
           </div>
           <div class="footer-col">
             <h2 class="footer-col__title">Ownership</h2>
             <ul role="list">
-              <li><a href="https://mikanomotors.com/page/book-service">Book a service</a></li>
-              <li><a href="https://mikanomotors.com/page/warranty-conditions">Warranty</a></li>
-              <li><a href="https://mikanomotors.com/page/roadside-assistance">Roadside assistance</a></li>
-              <li><a href="https://mikanomotors.com/page/contact-us">Genuine parts</a></li>
+              <li><a href="https://wa.me/2349045163359" target="_blank" rel="noopener">Book a service</a></li>
+              <li><a href="index.html#promise">Warranty</a></li>
+              <li><a href="index.html#promise">Roadside assistance</a></li>
+              <li><a href="https://wa.me/2349045163359" target="_blank" rel="noopener">Genuine parts</a></li>
             </ul>
           </div>
           <div class="footer-col">
             <h2 class="footer-col__title">Company</h2>
             <ul role="list">
-              <li><a href="https://mikanomotors.com/page/about-us">Our story</a></li>
+              <li><a href="index.html#story">Our story</a></li>
               <li><a href="index.html#story">Awards</a></li>
               <li><a href="index.html#news">News</a></li>
-              <li><a href="https://mikanomotors.com/page/recruitment">Careers</a></li>
-              <li><a href="https://mikanomotors.com/page/dealer-network">Become a dealer</a></li>
+              <li><a href="mailto:info@mikanomotors.com?subject=Careers">Careers</a></li>
+              <li><a href="mailto:info@mikanomotors.com?subject=Becoming%20a%20dealer">Become a dealer</a></li>
             </ul>
           </div>
           <div class="footer-col">
