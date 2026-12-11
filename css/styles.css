@@ -329,25 +329,28 @@ body.menu-open { overflow: hidden; }
 /* Pause / play control for the background video */
 .video-toggle {
   position: absolute;
-  right: var(--gutter);
-  bottom: clamp(56px, 10vh, 86px);
+  right: 20px;
+  bottom: 20px;
+  z-index: 2;
   display: grid;
   place-items: center;
-  width: 44px;
-  height: 44px;
+  width: 36px;
+  height: 36px;
   padding: 0;
-  border: 1px solid rgba(255, 255, 255, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.35);
   border-radius: 50%;
-  background: rgba(0, 0, 0, 0.25);
+  background: rgba(0, 0, 0, 0.3);
+  opacity: 0.75;
   cursor: pointer;
   transition: background-color var(--dur-fast) ease, border-color var(--dur-fast) ease;
 }
-.video-toggle:hover { background: var(--brand-red); border-color: transparent; }
+.video-toggle:hover { opacity: 1; background: var(--brand-red); border-color: transparent; }
+.video-toggle:focus-visible { opacity: 1; outline: 2px solid var(--white); outline-offset: 3px; }
 .video-toggle[hidden] { display: none; }
 
 .video-toggle__icon {
-  width: 10px;
-  height: 12px;
+  width: 9px;
+  height: 11px;
   border-left: 3px solid var(--white);
   border-right: 3px solid var(--white);
 }
@@ -356,7 +359,7 @@ body.menu-open { overflow: hidden; }
   height: 0;
   margin-left: 3px;
   border-style: solid;
-  border-width: 7px 0 7px 11px;
+  border-width: 6px 0 6px 10px;
   border-color: transparent transparent transparent var(--white);
 }
 
@@ -860,7 +863,6 @@ body.menu-open { overflow: hidden; }
 }
 .stat__label { font-size: 14px; color: rgba(255, 255, 255, 0.7); }
 
-.spotlight .video-toggle { bottom: clamp(56px, 7vw, 88px); }
 
 /* ---------- News & Events ---------- */
 .news__head {
@@ -1110,11 +1112,9 @@ a.news-card:hover .news-card__title,
   .hero__title { font-size: clamp(44px, 13vw, 64px); }
   .hero__actions { width: 100%; }
   .hero__actions .btn { flex: 1 1 150px; }
-  .video-toggle { top: 84px; bottom: auto; }
 
   .spotlight { min-height: 0; }
   .spotlight__inner { padding-top: 280px; padding-bottom: 48px; }
-  .spotlight .video-toggle { top: 24px; bottom: auto; }
   .spotlight__text { font-size: 16px; }
   .spotlight__stats { gap: 16px 28px; }
   .stat__value { font-size: 22px; }
@@ -1176,7 +1176,6 @@ a.news-card:hover .news-card__title,
 .key-stat { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 6px; padding-right: 16px; }
 .key-stat dd { margin: 0; font-family: var(--font-heading); font-size: clamp(30px, 3vw, 44px); line-height: 1; }
 .key-stat dt { font-size: 13px; color: rgba(255, 255, 255, 0.7); }
-.vhero .video-toggle { top: 104px; bottom: auto; }
 
 .page-vehicle section[id] { scroll-margin-top: 76px; }
 
@@ -1504,7 +1503,6 @@ html.theme-dark .highlights { background: var(--page-bg); }
   .vhero__lead { font-size: 16px; }
   .vhero__actions { width: 100%; }
   .vhero__actions .btn { flex: 1 1 150px; }
-  .vhero .video-toggle { top: 84px; }
   .key-stats { margin-top: 36px; }
   .vbar__name span { display: none; }
   .vbar__inner { min-height: 64px; gap: 16px; }
@@ -1565,19 +1563,6 @@ html.is-intro .intro {
 @media (prefers-reduced-motion: reduce) {
   .intro__logo { animation: none; opacity: 1; }
 }
-
-/* ---------- Brands not yet on this site: "Coming soon" ---------- */
-.brand-card--soon { cursor: default; }
-.brand-card--soon .brand-card__cta--soon { padding: 0 18px; background: rgba(255, 255, 255, 0.16); color: var(--white); }
-.brand-card--soon .brand-card__cta--soon .brand-card__cta-label { max-width: none; opacity: 1; }
-.brand-card--soon:hover .brand-card__img { transform: none; }
-@media (hover: hover) and (min-width: 1025px) {
-  .brand-row .brand-card--soon:hover { flex-grow: 1; }
-}
-.car-card--soon { cursor: default; }
-.car-card--soon:hover { border-color: var(--page-line); transform: none; }
-.car-card--soon:hover .car-card__media img { transform: none; }
-.car-card__soon { position: absolute; right: 20px; bottom: 20px; padding: 6px 12px; border-radius: 6px; background: var(--surface-warm); font-size: 13px; font-weight: 500; color: var(--page-fg); }
 
 /* ---------- Phones ---------- */
 @media (max-width: 1024px) {

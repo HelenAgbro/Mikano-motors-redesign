@@ -33,7 +33,9 @@
       function setToggle(paused) {
         if (!toggle) return;
         toggle.setAttribute("aria-pressed", paused ? "true" : "false");
-        if (label) label.textContent = paused ? "Play background video" : "Pause background video";
+        var text = paused ? "Play background video" : "Pause background video";
+        toggle.setAttribute("aria-label", text);
+        if (label) label.textContent = text;
       }
 
       // Optional pacing, set per video in the HTML:
@@ -111,7 +113,10 @@
       }
 
       // If the file is missing or fails, keep the poster and hide the control.
-      var source = video.querySelector("source");
+      // Only the last <source> failing means no file could play: a skipped source
+      // (such as the portrait file on a desktop screen) also fires "error".
+      var sources = video.querySelectorAll("source");
+      var source = sources[sources.length - 1];
       (source || video).addEventListener("error", function () {
         hasVideo = false;
         if (toggle) toggle.hidden = true;
